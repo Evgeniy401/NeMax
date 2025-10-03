@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "58603266539",
+    "project_id": "nemax-2c03f",
+    "storage_bucket": "nemax-2c03f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:58603266539:android:0e5159dd96ad28933179ae",
+        "android_client_info": {
+          "package_name": "com.example.nemax"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC9YKPO8d1YknL8aTWR5bJkm0wOnWYF7U0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
